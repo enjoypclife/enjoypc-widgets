@@ -1,0 +1,18 @@
+name: こうしてほしい / Feature request
+description: 新しい機能や、直してほしいところ / Suggest an idea or an improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        個人の情報は書かないでください。/ Please do not include personal information.
+  - type: textarea
+    id: idea
+    attributes:
+      label: どうなるとうれしいですか / What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 困っていること・使う場面 / Why is it useful?

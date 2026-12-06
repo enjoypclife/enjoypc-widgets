@@ -1,0 +1,50 @@
+name: 不具合の報告 / Bug report
+description: うまく動かないところを知らせる / Report something that does not work
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        知らせてくださって、ありがとうございます。
+        **名前・メールアドレス・ユーザー名が入ったフォルダーの場所など、個人の情報は書かないでください。画像に写っていないかも確かめてください。**
+
+        Thank you for the report.
+        **Please do not include personal information (names, e-mail addresses, file paths containing your user name), including in screenshots.**
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きましたか / What happened?
+      description: 何をしたときに、どうなったか / What you did and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: どうなってほしかったですか / What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: アプリのバージョン / App version
+      description: 設定画面 → 詳細設定 →「このアプリについて」/ Settings → Advanced →「このアプリについて」
+      placeholder: "0.1.0"
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 入れ方 / Edition
+      options:
+        - ZIP 版 / ZIP
+        - Microsoft Store 版 / Microsoft Store
+        - わからない / Not sure
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - わからない / Not sure
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 画像（あれば）/ Screenshots (optional)
+      description: 個人の情報が写っていないか確かめてから貼ってください / Please check that no personal information is visible
