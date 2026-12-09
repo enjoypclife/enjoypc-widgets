@@ -2,7 +2,7 @@
 
 Free desktop widgets for Windows — clock, CPU, memory, weather, calendar and more — that look good from the first launch, with no config files to write.
 
-> **Note:** The app is currently available in **Japanese only**. Other languages may come later.
+> The app is available in **Japanese and English** (it follows your Windows language; you can change it in the settings).
 
 [日本語の説明は下にあります](#日本語)
 
@@ -11,6 +11,7 @@ Free desktop widgets for Windows — clock, CPU, memory, weather, calendar and m
 - Clock, CPU, memory, disk, network, GPU, battery and more
 - Calendar, countdown, notes, timer, to-do list, launcher, photo frame
 - Weather (Open-Meteo), sunrise/sunset and world clock
+- Schedule: view events from Google Calendar and others (iCal address, view only)
 - One-click styles to change the look of every widget at once
 - No administrator rights needed
 - No usage data is ever sent. The internet is used only for features you turn on (such as weather).
@@ -39,7 +40,7 @@ All features are free. Support is entirely optional.
 
 ## License
 
-Free to use. See [LICENSE.md](LICENSE.md).
+Free to use. By using the app, you agree to the [Terms of Use](https://enjoypclife.net/tools/widgets/terms/). A short summary is in [LICENSE.md](LICENSE.md).
 
 ---
 
@@ -52,6 +53,7 @@ Windows のデスクトップに、時計やパソコンの状態（CPU・メモ
 - 時計・CPU・メモリ・ディスク・ネットワーク・GPU・バッテリーなど
 - カレンダー・カウントダウン・メモ・タイマー・やることリスト・ランチャー・フォトフレーム
 - 天気（Open-Meteo）、日の出・日の入り、世界時計
+- 予定：Google カレンダーなどの予定を見る（iCal のアドレス。見るだけ）
 - ボタン1つで、全体の見た目をまとめて着せ替え
 - 管理者の権限はいりません
 - 使い方の記録を送ることはありません。インターネットは、天気など、自分でオンにした機能のときだけ使います。
@@ -80,4 +82,4 @@ Windows のデスクトップに、時計やパソコンの状態（CPU・メモ
 
 ### 利用条件
 
-無料で使えます。くわしくは [LICENSE.md](LICENSE.md) を見てください。
+無料で使えます。使うと、[利用規約](https://enjoypclife.net/tools/widgets/terms/)に同意したことになります。短いまとめは [LICENSE.md](LICENSE.md) にあります。
