@@ -28,7 +28,7 @@ Download the latest ZIP from [Releases](../../releases).
 2. Move the folder somewhere like *Documents*.
 3. Run `DesktopWidget.exe`.
 
-The app is not code-signed, so Windows may show "Windows protected your PC" the first time. If you downloaded it from this page, click **More info** → **Run anyway**.
+The app is not code-signed, so Windows may show "Windows protected your PC" the first time. If you downloaded it from this page, click **More info** → **Run anyway**. The first start may also take about a minute with nothing on screen while your security software checks the app; please wait instead of double-clicking again.
 
 ## Reporting problems
 
@@ -70,7 +70,7 @@ Windows のデスクトップに、時計やパソコンの状態（CPU・メモ
 2. フォルダーを「ドキュメント」などに移します。
 3. 「DesktopWidget.exe」をダブルクリックします。
 
-電子署名が付いていないため、初めてのときに「Windows によって PC が保護されました」と出ることがあります。このページからダウンロードしたものなら、「詳細情報」→「実行」を押してください。
+電子署名が付いていないため、初めてのときに「Windows によって PC が保護されました」と出ることがあります。このページからダウンロードしたものなら、「詳細情報」→「実行」を押してください。また、初めての起動は、セキュリティソフトの検査で1分ほど何も出ないことがあります。何度もダブルクリックせずに、少し待ってください。
 
 ### 困ったとき
 
